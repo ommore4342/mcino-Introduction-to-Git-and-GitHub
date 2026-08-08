@@ -1,0 +1,14 @@
+Lenovo@LAPTOP-0HNP9TNL MINGW64 ~/OneDrive/Desktop/COURSERA/coursera_github/mcino-Introduction-to-Git-and-GitHub-backup (bug-fix-typo)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Lenovo@LAPTOP-0HNP9TNL MINGW64 ~/OneDrive/Desktop/COURSERA/coursera_github/mcino-Introduction-to-Git-and-GitHub-backup (main)
+$ git merge bug-fix-typo
+Updating fac6268..dc7390f
+Fast-forward
+ README.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+Lenovo@LAPTOP-0HNP9TNL MINGW64 ~/OneDrive/Desktop/COURSERA/coursera_github/mcino-Introduction-to-Git-and-GitHub-backup (main)
+$ notepad merge_branches
