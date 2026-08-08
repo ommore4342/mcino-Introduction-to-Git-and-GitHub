@@ -20,6 +20,6 @@ The calculator takes the following inputs:
 
 The calculator calculates and displays the simple interest based on the values provided by the user.
 
-### Project Files
+## Project Files
 
-- `simple-interest.sh` - Bash script for calculating simple interest
+- `simple-interest.sh` - Bash script for calculating simple interest.
